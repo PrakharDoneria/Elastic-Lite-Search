@@ -1,0 +1,2 @@
+Flask>=2.0
+psutil>=5.8   # optional, for server metrics; safe to omit if not available
