@@ -76,8 +76,8 @@ elastic-lite/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/PrakharDoneria/Music-Sync
-cd elastic-lite
+git clone https://github.com/PrakharDoneria/Elastic-Lite-Search
+cd elastic-lite-search
 ```
 
 ### 2️⃣ Create and Activate a Virtual Environment
